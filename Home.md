@@ -23,29 +23,45 @@ C:\Program Files\MongoDB\Server\4.0\data
 
 Download/clone the copy the codebase. In the project root directory execute "npm install" to get the node_modules into  your project folder. [Note: you can delete all the ^ symbol in the package.json file to get the exact version of the npm modules. Else the latest version of the corresponding node modules will be imported.]
 Create the database and import the schema.
+
 Now execute npm app.js or index.js, which ever is the mentioned one.
 
 
 
 Node:
+
 npm i -g nodemon -save
+
 npm start
+
 
 
 
 **# ==>Getting started MongoDB**
 
 db<-
+
 show dbs<-
+
 use crud1<-
+
 db.createCollection('employees');<-
+
 db.employees.insert({name:'Ipsita',position:'Developer',office:'India',salary:1200000});<-
+
 db.listCollections<-  ||  db.getCollectionInfos()
 
+
 Note:
+
 How to drop collection :  db.collection_name.drop()
+
 How to drop database :  db.dropDatabase()
+
 How to rename a database:
+
 db.copyDatabase('old_name', 'new_name');
+
 use old_name
+
 db.dropDatabase();
