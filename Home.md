@@ -34,34 +34,3 @@ npm i -g nodemon -save
 
 npm start
 
-
-
-
-**# ==>Getting started MongoDB**
-
-db<-
-
-show dbs<-
-
-use crud1<-
-
-db.createCollection('employees');<-
-
-db.employees.insert({name:'Ipsita',position:'Developer',office:'India',salary:1200000});<-
-
-db.listCollections<-  ||  db.getCollectionInfos()
-
-
-Note:
-
-How to drop collection :  db.collection_name.drop()
-
-How to drop database :  db.dropDatabase()
-
-How to rename a database:
-
-db.copyDatabase('old_name', 'new_name');
-
-use old_name
-
-db.dropDatabase();
