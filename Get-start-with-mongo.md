@@ -14,6 +14,10 @@ C:\Program Files\MongoDB\Server\4.0\data
 
 5. The official manual: https://docs.mongodb.com/manual
 
+Also : https://www.tutorialspoint.com/mongodb/mongodb_environment.htm
+
+https://www.guru99.com/node-js-mongodb.html
+
 
 
 
@@ -30,6 +34,15 @@ db.createCollection('employees');<-
 db.employees.insert({name:'Ipsita',position:'Developer',office:'India',salary:1200000});<-
 
 db.listCollections<-  ||  db.getCollectionInfos()
+
+How to show the database name, number of collection and documents in the database: db.stats()<-
+list of all collections for current database: show collections<-  ||  db.getCollectionNames()<-
+
+How to save / update a document: db.<collectionName>.save({"_id": new ObjectId("jhgsdjhgdsf"), field1: "value", field2: "value"});
+
+How to retrieve all records of a collection : db.<collectionName>.find();
+
+How to check how many documents are present in a collection: db.<collectionName>.count();
 
 
 Note:
