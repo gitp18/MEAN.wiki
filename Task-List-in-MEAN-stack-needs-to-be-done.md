@@ -1,4 +1,4 @@
-    1. simple crud application[i. same/different page for insert form and listing table, ii. Grid-List view]
+    1. simple crud application[i. same/different page for insert form and listing table, ii. Grid view-List view]
 
     2. Ready-to-go User module [
         i> Simple Signin-Signup, Forget password, change password, Remember Me, Email-Mobile confirmation during registration
@@ -13,7 +13,9 @@
 
     5. One sample blog site
 
-    6. A polling and an online-test site
+    6. A polling site
+
+ an online-test site
 
     7. One sample e-commerce site 
 
