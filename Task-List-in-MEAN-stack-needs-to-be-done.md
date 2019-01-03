@@ -5,7 +5,9 @@
 
         ii> User listing, searching, sorting, filtering (Activate/Deactivate/Delete, Export (to excel, pdf, zip), Mail send- Both single & bulk action by admin)
 
-        iii> Site settings, Mail template settings ]
+        iii> Pagination, Load more, Lazy loading
+
+        iv> Site settings, Mail template settings ]
 
     3. Frequently used form samples with varieties of validation and submit
 
