@@ -15,8 +15,8 @@
 
     6. A polling site
 
- an online-test site
+    7. online-test site
 
-    7. One sample e-commerce site 
+    8. One sample e-commerce site 
 
 and many more(will be added gradually)
