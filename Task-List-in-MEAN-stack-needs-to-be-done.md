@@ -18,13 +18,15 @@
 
     5. 3rd party integration : Google Map, Payment gateway integration, Social networking Signin-Signup, Mailchimp, SMS gateway integration, 
 
-    6. One sample blog site
+    6. Internationalization
 
-    7. A polling site
+    7. One sample blog site
 
-    8. online-test site
+    8. A polling site
 
-    9. One sample e-commerce site 
+    9. online-test site
+
+    10. One sample e-commerce site 
 
 
 and many more(will be added gradually)
