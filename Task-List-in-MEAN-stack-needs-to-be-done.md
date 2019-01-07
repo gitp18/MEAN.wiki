@@ -5,6 +5,7 @@
     2. Ready-to-go User module [
         i> a. Sample Signin-Signup, Forget password, change password, Remember Me, 
            b. Email-Mobile confirmation to verify Signup
+           c. Captcha validation
 
         ii> User listing, searching, sorting, filtering (Activate/Deactivate/Delete, Export (to excel, pdf, zip), Mail send- Both single & bulk action by admin), In-line editing
 
@@ -20,13 +21,15 @@
 
     6. Internationalization
 
-    7. One sample blog site
+    7. Mail send from localhost, https setting in localhost
 
-    8. A polling site
+    8. One sample blog site
 
-    9. online-test site
+    9. A polling site
 
-    10. One sample e-commerce site 
+    10. online-test site
+
+    11. One sample e-commerce site 
 
 
 and many more(will be added gradually)
