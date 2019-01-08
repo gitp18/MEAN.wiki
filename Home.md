@@ -19,8 +19,12 @@ npm start
 B. Inside MEAN: ng new Angular
 cd Angular
 ng serve / ng serve --host 127.0.0.1 --port 4201 
+ng g c user
+Inside MEAN/Angular/user : ng g c sign-up [for child-component sign-up]
+ng g c sign-up [for child-component forget password]
 
-
+create service folder inside app. Inside Angular/src/app/service: ng g s user
+create the model class inside Angular/src/app/service: ng g class user --type=model
 
 
 https://github.com/CodAffection/MEAN-Stack-User-Registration---Back-End
