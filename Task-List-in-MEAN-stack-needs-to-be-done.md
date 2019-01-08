@@ -3,7 +3,7 @@
             ii. Grid view-List view option in listing]
 
     2. Ready-to-go User module [
-        i> a. Sample Signin-Signup, Forget password, change password, Remember Me, 
+        i> a. Sample Signin-Signup, Signout, Forget password, change password, Remember Me, 
            b. Email-Mobile confirmation to verify Signup
            c. Captcha validation
 
