@@ -12,19 +12,58 @@ Now execute npm app.js or index.js, which ever is the mentioned one.
 
 Create "Angular" directory for the front view part and "Node" for the controller and model part, inside your project folder, "MEAN".
 A. Inside MEAN/Node : npm init<- create your package.json
+
  npm i express nodemon body-parser cors --save
+
 MEAN/Node/package.json: script:{ "start": nodemon index.js
+
 npm start
 
-B. Inside MEAN: ng new Angular
-cd Angular
-ng serve / ng serve --host 127.0.0.1 --port 4201 
-ng g c user
-Inside MEAN/Angular/user : ng g c sign-up [for child-component sign-up]
-ng g c sign-up [for child-component forget password]
 
-create service folder inside app. Inside Angular/src/app/service: ng g s user
-create the model class inside Angular/src/app/service: ng g class user --type=model
+B. Inside MEAN: 
+    i. ng new Angular or
+    
+    ii. ng new Angular --skip-tests true
+
+cd Angular
+
+MEAN/Angular>ng serve
+
+             ng serve --host 127.0.0.1 --port 4201 [To execute in the browser]
+
+             ng serve -o [execute the application in your default browser]
+
+             code . [code<space>dot  <- To open the code in the visual studio]
+
+
+MEAN/Angular>ng g c user
+
+MEAN/Angular>ng g c user/listUser --spec false --flat true [src/app/user/list-user.component.html|.ts|.css 
+
+                                                            and src/app/app.module.ts is updated]
+
+MEAN/Angular>ng g c user/createUser --spec false --flat true [src/app/user/create-user.component.html|.ts|.css 
+
+                                                            and src/app/app.module.ts is updated]
+
+
+MEAN/Angular/src/app/user>ng g c sign-up [for child-component sign-up]
+
+MEAN/Angular/src/app/user>ng g c forget-password [for child-component forget password]
+
+create "service" folder inside Angular/src/app and then Inside MEAN/Angular/src/app/service>ng g s user
+
+create the model class inside Angular/src/app/service>ng g class user --type=model
+
+       1. <router-outlet></router-outlet> inside MEAN/Angular/src/app/app.component.html
+
+       2. <router-outlet></router-outlet> inside MEAN/Angular/src/app/user/user.component.html
+
+       3. 
+
+
+
+
 
 
 https://github.com/CodAffection/MEAN-Stack-User-Registration---Back-End
