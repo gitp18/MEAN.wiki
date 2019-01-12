@@ -11,6 +11,7 @@ Now execute npm app.js or index.js, which ever is the mentioned one.
 # 2. Write it from the scratch
 
 Create "Angular" directory for the front view part and "Node" for the controller and model part, inside your project folder, "MEAN".
+
 A. Inside MEAN/Node : npm init<- create your package.json
 
  npm i express nodemon body-parser cors --save
@@ -21,6 +22,7 @@ npm start
 
 
 B. Inside MEAN: 
+
     i. ng new Angular or
     
     ii. ng new Angular --skip-tests true
@@ -51,7 +53,13 @@ MEAN/Angular/src/app/user>ng g c sign-up [for child-component sign-up]
 
 MEAN/Angular/src/app/user>ng g c forget-password [for child-component forget password]
 
-create "service" folder inside Angular/src/app and then Inside MEAN/Angular/src/app/service>ng g s user
+->How to create a service in Angular
+
+step1: Create the service
+
+create "service" folder inside Angular/src/app and then Inside MEAN/Angular/src/app/service>ng g s user to create generate new service, user.service.ts
+
+step2: Register the service
 
 create the model class inside Angular/src/app/service>ng g class user --type=model
 
