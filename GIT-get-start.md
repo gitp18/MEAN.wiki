@@ -19,7 +19,7 @@ Note: To edit this file, you can use a text editor such as nano: nano ~/.gitconf
 
 ->Create your project folder. Open console inside your project folder and 
 git init
-git clone https://gitlab.com/oditek-solutions/lendingkart.git
+git clone https://gitlab.com/<path-to-the-repo>.git
 username
 password
 
