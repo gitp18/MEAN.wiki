@@ -61,19 +61,19 @@ How to drop database :  `db.dropDatabase()`
 `)`
 
 //Value change(from string to date) for a single document: 
-db.getCollection("feedbacks").update({ _id: ObjectId("5c6a8bcfce1454086fefb879") }, { $set: { "added_on": "18-02-2018" } })
+`db.getCollection("feedbacks").update({ _id: ObjectId("5c6a8bcfce1454086fefb879") }, { $set: { "added_on": "18-02-2018" } })`
 
 //Type change(from string to date) for a single document: 
-db.getCollection("feedbacks").update({ _id: ObjectId("5c6a8bcfce1454086fefb879") }, { $set: { "added_on": ISODate("2019-02-26T16:42:15.000+05:30") } })
+`db.getCollection("feedbacks").update({ _id: ObjectId("5c6a8bcfce1454086fefb879") }, { $set: { "added_on": ISODate("2019-02-26T16:42:15.000+05:30") } })`
 
 //Remove a field from current document:
-db.getCollection("feedbacks").update(
-	{ _id: ObjectId("5c6a8bcfce1454086fefb879") }, 
-	{ $unset: { "added_on_time": 1 } }, { multi: false }
-); 
+`db.getCollection("feedbacks").update(`
+	`{ _id: ObjectId("5c6a8bcfce1454086fefb879") }, `
+	`{ $unset: { "added_on_time": 1 } }, { multi: false }`
+`); `
 
 //Remove a field from all documents:
-db.getCollection("feedbacks").update({}, { $unset: { "added_on_time": 1 }}, { multi: true }); 
+`db.getCollection("feedbacks").update({}, { $unset: { "added_on_time": 1 }}, { multi: true }); `
 
 
 //Add index
@@ -118,21 +118,21 @@ db.getCollection("feedbacks").update({}, { $unset: { "added_on_time": 1 }}, { mu
 
 ->Update single sub-sub-document of Array/Object type
 
-db.allocations.update({ _id: ObjectId("5c6d456cd675f4265c06fe2a") },
-    { $set: { "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.reso_status": "UNRESO1" } })
+`db.allocations.update({ _id: ObjectId("5c6d456cd675f4265c06fe2a") },`
+    `{ $set: { "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.reso_status": "UNRESO1" } })`
 
 ->Update multiple sub-sub-document of Array/Object type
 
-db.users.update(
-    {$and: [{"for_the_month": 2}, {"for_the_year": 2019}]},
-    { $set: 
-        { "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.col1": "UNRESO1" ,
-         "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.col2": "abc",
-         "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.col3": "def",
-         "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.1.col1": "pqr" ,
-         "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.1.col2": "mno",
-         "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.1.col3": "suv" }
-    })
+`db.users.update(`
+    `{$and: [{"for_the_month": 2}, {"for_the_year": 2019}]},`
+    `{ $set: `
+        `{ "zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.col1": "UNRESO1" ,`
+         `"zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.col2": "abc",`
+         `"zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.0.col3": "def",`
+         `"zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.1.col1": "pqr" ,`
+         `"zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.1.col2": "mno",`
+         `"zone_list.0.state_list.0.location_list.0.task_list.0.loan_accounts_assigned.1.col3": "suv" }`
+`})`
 
 
 ***
@@ -146,47 +146,53 @@ db.users.update(
 //delete all documents whose one column value matches with the provided value
 
 //delete a particular document
-User.findByIdAndRemove({_id: mongoose.Types.ObjectId(req.params._id)}, (err, doc) => {
-	if(err) res.status(202).send({ "status": 202, "message": "Please try again."});
-	else res.status(200).send({ "status": 200, "message": "Record deleted successfully."});
-});
+`User.findByIdAndRemove({_id: mongoose.Types.ObjectId(req.params._id)}, (err, doc) => {`
+	`if(err) res.status(202).send({ "status": 202, "message": "Please try again."});`
+	`else res.status(200).send({ "status": 200, "message": "Record deleted successfully."});`
+`});`
 
 //delete a sub-document
 
 //delete a sub-sub-document in object list / array list
 
+//delete all documents in a collection 
+`Product.remove({}, function(err, obj) {`
+	`if (err)  console.log( err);`
+	`//else console.log(obj.result.n + " document(s) deleted");`
+	`else console.log( " document(s) deleted");`
+`});`
 
 ***
 
 # **# ==>SELECT**
 
 // 
-db.feedbacks.find(
-    {$and: [
-        {promise_date: {$eq: ISODate("1970-01-01T00:00:00.000Z")}}, 
-        {added_on: {$ne: ISODate("1970-01-01T00:00:00.000Z")}}
-    ]},
-    {_id: 0, latitude: 0, longitude: 0, added_on_time: 0}
-)//{added_on: {$ne: {$gte: ISODate("2019-02-01T00:00:00.000Z"), $lt: ISODate("2019-03-01T00:00:00.000Z")}}}
+`db.feedbacks.find(`
+    `{$and: [`
+        `{promise_date: {$eq: ISODate("1970-01-01T00:00:00.000Z")}}, `
+        `{added_on: {$ne: ISODate("1970-01-01T00:00:00.000Z")}}`
+    `]},`
+    `{_id: 0, latitude: 0, longitude: 0, added_on_time: 0}`
+`)//{added_on: {$ne: {$gte: ISODate("2019-02-01T00:00:00.000Z"), $lt: ISODate("2019-03-01T00:00:00.000Z")}}}`
 
-db.users.aggregate([
-	{ $match: { "added_on": ISODate("2019-04-01T00:00:00.000Z")}},
-	{ $project: {"_id": 0, "full_name": 1, "login_id": 1}}
-])
+`db.users.aggregate([`
+	`{ $match: { "added_on": ISODate("2019-04-01T00:00:00.000Z")}},`
+	`{ $project: {"_id": 0, "full_name": 1, "login_id": 1}}`
+`])`
 
-db.users.aggregate([
-	{ $match: { "user_type": 2 }},
-	{ $match: { "added_on": {$gte: ISODate("2019-03-01T00:00:00.000Z"), $lt: ISODate("2019-04-01T00:00:00.000Z")}}},
-	{ $project: {"_id": 0, "added_on": 1, "login_id": 1 }}
-])
+`db.users.aggregate([`
+	`{ $match: { "user_type": 2 }},`
+	`{ $match: { "added_on": {$gte: ISODate("2019-03-01T00:00:00.000Z"), $lt: ISODate("2019-04-01T00:00:00.000Z")}}},`
+	`{ $project: {"_id": 0, "added_on": 1, "login_id": 1 }}`
+`])`
 
-db.feedbacks.aggregate([
-	{ $match: { "login_id": "abcd@gmail.com" }},
-	{ $match: { "added_on": ISODate("1970-01-01T00:00:00.000Z")}},
-	{ $project: { "_id": 0, "added_on": 1, "L_id": 1, "login_id": 1, "user_pkId": 1 }},
-	{ $sort: {"L_id" : 1}}
-])
-db.users.aggregate([
-	{ $match: { "user_type": 1 }},
-	{ $project: { "_id": 0, "added_on": 1, "is_login": 1 }}
-])
+`db.feedbacks.aggregate([`
+	`{ $match: { "login_id": "abcd@gmail.com" }},`
+	`{ $match: { "added_on": ISODate("1970-01-01T00:00:00.000Z")}},`
+	`{ $project: { "_id": 0, "added_on": 1, "L_id": 1, "login_id": 1, "user_pkId": 1 }},`
+	`{ $sort: {"L_id" : 1}}`
+`])`
+`db.users.aggregate([`
+	`{ $match: { "user_type": 1 }},`
+	`{ $project: { "_id": 0, "added_on": 1, "is_login": 1 }}`
+`])`
