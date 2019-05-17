@@ -25,11 +25,6 @@ How to drop collection :  `db.collection_name.drop()`
 
 How to drop database :  `db.dropDatabase()`
 
-// How to authenticate admin
-`use admin`
-`db.auth("muser", "mpwd#*:");`
-`use ecol`
-
 
 //rename a database: 
 
@@ -87,6 +82,12 @@ How to drop database :  `db.dropDatabase()`
 
 `mongoexport --host <host_name> --username <user_name> --password <password> --db <database_name> --collection <collection_name> --out <output_file>`
 
+
+`use admin`
+
+`db.auth("muser", "mpwd#*:");`
+
+`use ecol`
 
 `sudo mongoexport --host 13.123.456.78 -u muser -p 'mpwd#*:' --authenticationDatabase admin --db ecol --collection users --out /var/www/Feb2019Data/users.json`
 
