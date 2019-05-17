@@ -33,5 +33,6 @@
 
     11. One sample e-commerce site 
 
+==> Sequelize, Native query
 
 and many more(will be added gradually)
