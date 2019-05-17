@@ -74,13 +74,13 @@ Now in the browser `http://127.0.0.1:8080`
 
 MEAN/Angular>`ng g c user`
 
-MEAN/Angular>`ng g c user/listUser --spec false --flat true` [src/app/user/list-user.component.html|.ts|.css 
+MEAN/Angular>`ng g c user/listUser --spec false --flat true`
 
-                                                            and src/app/app.module.ts is updated]
+[src/app/user/list-user.component.html|.ts|.css and src/app/app.module.ts is updated]
 
-MEAN/Angular>`ng g c user/createUser --spec false --flat true` [src/app/user/create-user.component.html|.ts|.css 
+MEAN/Angular>`ng g c user/createUser --spec false --flat true` 
 
-                                                            and src/app/app.module.ts is updated]
+[src/app/user/create-user.component.html|.ts|.css and src/app/app.module.ts is updated]
 
 
 MEAN/Angular/src/app/user>`ng g c sign-up` [for child-component sign-up]
@@ -98,11 +98,11 @@ step2: Register the service
 
 create the model class inside Angular/src/app/service>`ng g class user --type=model`
 
-       1. <router-outlet></router-outlet> inside MEAN/Angular/src/app/app.component.html
+1. <router-outlet></router-outlet> inside MEAN/Angular/src/app/app.component.html
 
-       2. <router-outlet></router-outlet> inside MEAN/Angular/src/app/user/user.component.html
+2. <router-outlet></router-outlet> inside MEAN/Angular/src/app/user/user.component.html
 
-       3. 
+3. 
 
 
 
