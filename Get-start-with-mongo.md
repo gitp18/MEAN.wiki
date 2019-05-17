@@ -21,17 +21,45 @@ How to retrieve all records of a collection: `db.<collectionName>.find();`
 
 How to check how many documents are present in a collection: `db.<collectionName>.count();`
 
-
-Note:
-
 How to drop collection :  `db.collection_name.drop()`
 
 How to drop database :  `db.dropDatabase()`
 
-How to rename a database: `db.copyDatabase('old_name', 'new_name');`
+//rename a database: 
 
+`db.copyDatabase('old_name', 'new_name');`
 `use old_name`
-
 `db.dropDatabase();`
 
 
+//rename a field for all documents in a collection
+
+`db.getCollection("users").update(`
+    `{},`
+    `{ $rename: { "access_key": "is_login" } },`
+    `{ multi: true }`
+`)`
+
+//alter data type of a field for all the documents in a collection
+
+`db.getCollection("users").update(`
+    `{},`
+    `{ $set: { "is_login": true } },`
+    `{ multi: true }`
+`)`
+
+`db.getCollection("users").update(`
+    `{ device_id: ''},`
+    `{ $set: { "is_login": false } },`
+    `{ multi: true }`
+`)`
+
+
+//delete all documents whose one field value is blank(latitude: '')
+
+`db.feedbacks.deleteMany({latitude: ''})`
+
+
+//Add index
+
+`db.getCollection("feedbacks").createIndex({ "cl_contract_id": 1 })`
