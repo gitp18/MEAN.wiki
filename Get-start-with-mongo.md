@@ -25,6 +25,12 @@ How to drop collection :  `db.collection_name.drop()`
 
 How to drop database :  `db.dropDatabase()`
 
+// How to authenticate admin
+`use admin`
+`db.auth("user", "pwd");`
+`use ecol`
+
+
 //rename a database: 
 
 `db.copyDatabase('old_name', 'new_name');`
@@ -63,3 +69,11 @@ How to drop database :  `db.dropDatabase()`
 //Add index
 
 `db.getCollection("feedbacks").createIndex({ "cl_contract_id": 1 })`
+
+
+***
+
+# **# ==>INSERT**
+-> `db.users.save({"login_id" : "admin@gmail.com", "password" : "a0$EF.WctT0SEK8A9KKY7GX/esm5PraghxScAGZc7RrzH8Onrxhj449a", "full_name" : "SITE ADMIN", "user_type" : 1, "saltSecret" : "", "is_active" : 1, "is_login" : false, "added_on": ISODate("2019-05-13T17:01:30.131+05:30"), "longitude": "77.27652439714697", "latitude": "28.672528043013987"})`
+
+->
