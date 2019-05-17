@@ -82,6 +82,7 @@ How to drop database :  `db.dropDatabase()`
 
 `mongoexport --host <host_name> --username <user_name> --password <password> --db <database_name> --collection <collection_name> --out <output_file>`
 
+->In Prod
 
 `use admin`
 
@@ -93,6 +94,19 @@ How to drop database :  `db.dropDatabase()`
 
 `sudo mongoimport --host 13.123.456.78 -u muser -p 'mpwd#*:' --authenticationDatabase admin --db ecol --collection users --file /var/www/Feb2019Data/users.json`
 
+`sudo mongoimport --host 13.123.456.78 --port 27017 -u muser -p 'mpwd#*:' --authenticationDatabase admin --db ecol --collection users --file /var/www/Feb2019Data/users.json`
+
+->In localserver
+
+`sudo mongoexport -db dbName --out /var/qapro/`
+
+`sudo mongoexport -db dbName -c allocations -out /var/qapro/`
+
+->In local sys
+
+`sudo mongoexport --db newdb -c restaurants --out newdbexport.json`
+
+`sudo mongoimport --db newdb --collection restaurants --file primer-dataset.json`
 
 ***
 
