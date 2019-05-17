@@ -27,7 +27,7 @@ How to drop database :  `db.dropDatabase()`
 
 // How to authenticate admin
 `use admin`
-`db.auth("user", "pwd");`
+`db.auth("muser", "mpwd#*:");`
 `use ecol`
 
 
@@ -73,7 +73,34 @@ How to drop database :  `db.dropDatabase()`
 
 ***
 
+`mongoimport --host <host_name> --username <user_name> --password <password> --db <database_name> --collection <collection_name> --file <input_file>`
+
+`mongoexport --host <host_name> --username <user_name> --password <password> --db <database_name> --collection <collection_name> --out <output_file>`
+
+
+`sudo mongoexport --host 13.123.456.78 -u muser -p 'mpwd#*:' --authenticationDatabase admin --db ecol --collection users --out /var/www/Feb2019Data/users.json`
+
+`sudo mongoimport --host 13.123.456.78 -u muser -p 'mpwd#*:' --authenticationDatabase admin --db ecol --collection users --file /var/www/Feb2019Data/users.json`
+
+
+***
+
 # **# ==>INSERT**
 -> `db.users.save({"login_id" : "admin@gmail.com", "password" : "a0$EF.WctT0SEK8A9KKY7GX/esm5PraghxScAGZc7RrzH8Onrxhj449a", "full_name" : "SITE ADMIN", "user_type" : 1, "saltSecret" : "", "is_active" : 1, "is_login" : false, "added_on": ISODate("2019-05-13T17:01:30.131+05:30"), "longitude": "77.27652439714697", "latitude": "28.672528043013987"})`
 
 ->
+
+***
+
+# **# ==>UPDATE**
+
+
+***
+
+# **# ==>DELETE**
+
+
+***
+
+# **# ==>SELECT**
+
