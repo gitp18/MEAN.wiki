@@ -17,3 +17,25 @@ Since, res.render() looks for view engine.
 
 
 
+During Angular installation:
+
+->Issue: could not find module @angular-devkit/build-angular from my-app
+
+Install @angular-devkit/build-angular as dev dependency. This package is newly introduced in Angular 6.0
+
+MEAN/Angular> `npm install --save-dev @angular-devkit/build-angular`
+
+
+
+->Issue: ng command not found error
+
+MEAN/Angular> `npm link @angular/cli`
+
+
+
+->Issue: You seem to not be depending on "@angular/core" and/or "rxjs"
+
+MEAN/Angular> `npm link`
+
+MEAN/Angular> `ng serve`
+
