@@ -13,7 +13,9 @@ Now you want to pull and get the copy in your local.
 
 
 ->**login(git login)**
+
 `git config --global user.name "Your Name"`
+
 `git config --global user.email "youremail@domain.com"`
 
 (
