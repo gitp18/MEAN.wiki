@@ -33,16 +33,44 @@ Note: flag
 
 -> `-g` (`--global`): globally
 
+-> Now start your NodeJs application: `node index.js` <-
+
+You can also follow the below to execute your application in watchmode:
+
 MEAN/Node/package.json: script:{ `"start": nodemon index.js`
 
-`npm start`<-
+`npm start` <-
 
 
-B. Inside MEAN: 
+B. Install Angluar CLI via `npm` :
+   
+    i. `$ npm install -g @angular/cli` or `npm install @angular/cli@latest` -> for latest version
+
+    ii. `npm install -g @angular/cli@wished.version.here` -> for a particular version
+
+        `npm -g install @angular/cli@8.*` -> For ^8.0.0
+
+        `npm install -g @angular/cli@8.3.19`
+
+Note: No longer angular-cli but angular/cli now.
+
+Note: By default, the CLI use the local Angular-CLI rather than the globally installed one, so you can still use the latest version elsewhere.
+
+`npm install @angular/{common,compiler,compiler-cli,core,forms,http,platform-browser,platform-browser-dynamic,platform-server,router,animations}@latest`
+
+-> How to uninstall Angular:
+
+`npm uninstall -g @angular/cli`
+
+`npm cache clean` or `npm cache verify`
+
+Create Angular application Inside MEAN: 
 
     i. `ng new Angular` or 
     
     ii. `ng new Angular --skip-tests true`
+    
+    iii. ``
 
 `cd Angular`
 
