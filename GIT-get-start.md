@@ -23,11 +23,36 @@ Note: To edit this file, you can use a text editor such as nano: nano ~/.gitconf
 [user]
   name = Your Name
   email = youremail@domain.com
+
+**How to log out:**
+
+`git config --global --unset user.name`
+
+`git config --global --unset user.email`
+
+`git config --global --unset credential.helper`
+
+Or all your global settings: `git config --global --unset-all'
+
 )
 
-->Create your project folder. Open console inside your project folder and 
+**->Get start:**
+
+A. Start from scratch:
+
+Create your project folder. Open console inside your project folder and 
 
 `git init`
+
+`git add <filename>` (for a specific file) or 
+
+`git add .` (for all files) or 
+
+`git add <startOfFileName*>` (for a specific category of files)
+
+`git commit -m "<commit-message>"
+
+B. Fetch from existing:
 
 `git clone https://gitlab.com/<path-to-the-repo>.git`
 
