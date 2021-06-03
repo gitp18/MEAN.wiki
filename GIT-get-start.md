@@ -50,7 +50,12 @@ Create your project folder. Open console inside your project folder and
 
 `git add <startOfFileName*>` (for a specific category of files)
 
-`git commit -m "<commit-message>"
+`git commit -m "<commit-message>"`
+
+`git remote add origin 'your_github_repository_url.git'`
+
+`git push -u origin master`
+
 
 B. Fetch from existing:
 
