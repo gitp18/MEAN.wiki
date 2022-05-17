@@ -32,8 +32,24 @@ Note: To edit this file, you can use a text editor such as nano: nano ~/.gitconf
 
 `git config --global --unset credential.helper`
 
-Or all your global settings: `git config --global --unset-all'
+Unset all your global settings in one command: `git config --global --unset-all`
 
+
+
+**How to check my git username,email and password:**
+
+`git config --global user.name`
+
+`git config --global user.email`
+
+`git config --global user.password`
+
+
+**List all username & email:**
+
+`git config --global --get user.name`
+
+`git config --global --get user.email`
 )
 
 **->Get start:**
